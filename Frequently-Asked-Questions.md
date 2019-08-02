@@ -1,3 +1,9 @@
+## Can I use it for customer projects?
+Yes, please do! Although we don't offer direct support we will attempt to fix any issues on a best effort basis.
+
+## Is it free?
+Yes! If you like it then please Star or Watch the project, or if you're a SoftwareAG employee then comment on SolutionBook, this allows us to allocate more time to it.
+
 ## What can I migrate?
 - Applications
 - Dashboards
@@ -19,7 +25,7 @@ This was a conscious decision, if you are migrating from one tenant with a set o
 ### On a dashboard, HTML widget links to devices/dashboards aren't updated
 Currently only IDs that are completely safe to update are replaced (we're considering adding unsafe replacement in the future). Just manually update the dashboards afterwards.
 ### I migrated an application and the deviceIds and dashboards don't seem to have updated...
-Applications can contain a template for how dashboards should look, if these contain a deviceId then these aren't (currently, see the unsafe replacement feature) updated. However if these dashboards have already been created (by accessing them on the source tenant) then the dashboards will be updated.
+Applications can contain a template for how dashboards should look, if these contain a deviceId then these aren't (currently, see the unsafe replacement feature) updated. However if these dashboards have already been created (by accessing them on the source tenant) and they are also being migrated then the dashboards will be updated.
 
 ## User permissions
 - You must have full read access to the tenant being copied from
