@@ -46,4 +46,4 @@ The tenant that you run the migration tool is accessible without crossing origin
 - Select Settings -> Application in the navigator (On the left)
 - You should see a section labelled Access Control, with an input labelled Allowed Domain
 - There are various things you could enter into the box but easiest is `*`
-- 
+- Click Save access control
