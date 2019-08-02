@@ -1,2 +1,27 @@
-* User permissions...
-* CORS...
+## What can I migrate?
+- Applications
+- Dashboards
+- Managed Objects
+  - Devices
+  - ...
+- Smart Rules
+- Simulators
+
+## What can't I migrate? These might be feature requests - If you need them then flag them
+- Measurements
+- Esper
+- Application specific managed objects...
+  - Often managedObjects associated with particular applications need to be 
+
+## Are there any limitations?
+- External IDs are not copied for devices
+  - This was a conscious decision, if you are migrating from one tenant with a set of devices to a different tenant with a different set of devices then those devices will already have external IDs that we don't want to overwrite
+- On a dashboard, HTML widget links to devices/dashboards aren't updated
+  - Currently only IDs that are completely safe to update are replaced (we're considering adding unsafe replacement in the future). Just manually update the dashboards afterwards.
+- I migrated an application and the deviceIds and dashboards don't seem to have updated...
+  - Applications can contain a template for how dashboards should look, if these contain a deviceId then these aren't (currently, see the unsafe replacement feature) updated
+
+## User permissions
+- The User 
+
+## CORS...
