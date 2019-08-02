@@ -34,7 +34,7 @@ Applications can contain a template for how dashboards should look, if these con
 
 ## CORS
 ### What is CORS?
-Cross Origin Resource Sharing is the browsers avoid being tricked into sending login Cookies from rogue websites.
+Cross Origin Resource Sharing is how the browsers avoid being tricked into sending login Cookies from rogue websites.
 
 ### Why does this impact this tool?
 Different tenants operate on different domains, so to migrate from one tenant to another we have to talk (a)cross origins.
