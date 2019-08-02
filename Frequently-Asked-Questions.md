@@ -22,6 +22,8 @@
   - Applications can contain a template for how dashboards should look, if these contain a deviceId then these aren't (currently, see the unsafe replacement feature) updated
 
 ## User permissions
-- The User 
+- You must have full read access to the tenant being copied from
+- You must have full write access to the tenant being copied to
+  - This is more than just the admin access (select everything in the options)
 
 ## CORS...
