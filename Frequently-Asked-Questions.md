@@ -11,7 +11,7 @@
 - Measurements
 - Esper
 - Application specific managed objects...
-  - Often managedObjects associated with particular applications need to be 
+  - Often managedObjects associated with particular applications need to be created by the application that uses them, it is difficult for us to know this so they may not work after migrating
 
 ## Are there any limitations?
 - External IDs are not copied for devices
