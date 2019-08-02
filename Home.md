@@ -1,1 +1,1 @@
-Welcome to the cumulocity-migration-tool wiki!
+Frequently Asked Questions
