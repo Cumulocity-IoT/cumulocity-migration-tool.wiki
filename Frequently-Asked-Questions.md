@@ -32,4 +32,18 @@ Applications can contain a template for how dashboards should look, if these con
 - You must have full write access to the tenant being copied to
   - This is more than just the admin access (select everything in the options)
 
-## CORS...
+## CORS
+### What is CORS?
+Cross Origin Resource Sharing is the browsers avoid being tricked into sending login Cookies from rogue websites.
+
+### Why does this impact this tool?
+Different tenants operate on different domains, so to migrate from one tenant to another we have to talk (a)cross origins.
+
+### What do I have to do?
+The tenant that you run the migration tool is accessible without crossing origins and so no changes have to be made on that tenant. The other tenant (Usually the source tenant) needs to have Access Control, Allowed Domain set so that the migration tool can access it. To do so:
+- Log into the tenant with Admin rights
+- Head to the Administration screen
+- Select Settings -> Application in the navigator (On the left)
+- You should see a section labelled Access Control, with an input labelled Allowed Domain
+- There are various things you could enter into the box but easiest is `*`
+- 
