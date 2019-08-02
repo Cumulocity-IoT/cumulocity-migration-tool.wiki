@@ -1,1 +1,1 @@
-[Frequently Asked Questions](./Frequently-Asked-Questions)
+[FAQ (Frequently Asked Questions)](./Frequently-Asked-Questions)
